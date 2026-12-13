@@ -45,6 +45,7 @@ The thesis is grounded in working implementations:
 
 | Version | Date | Changes |
 |---------|------|---------|
+| 2.0 | December 2026 | Published revision. The May text is preserved at versions/THESIS-v1.0.md |
 | v3 | May 2026 | Added losing trajectory, expanded phased implementation guidance |
 | v2 | May 2026 | Added cost quantification, liability caveat, infrastructure stack, compounding advantage |
 | v1 | May 2026 | Initial draft |
