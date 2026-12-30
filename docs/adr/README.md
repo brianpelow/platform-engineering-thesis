@@ -1,4 +1,5 @@
-# Architecture Decision Records
+# Architecture decision records
 
-This directory will contain ADRs documenting key decisions in the thesis framework
-as the accompanying implementation work evolves.
+| Record | Decision |
+|--------|----------|
+| [0001](./0001-revisions-are-versioned.md) | Revisions are versioned |

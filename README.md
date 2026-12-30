@@ -35,7 +35,7 @@ The thesis is grounded in working implementations:
 
 | Repo | What it demonstrates |
 |------|---------------------|
-| [orbit-platform](https://github.com/brianpelow/orbit-platform) | 6-stage production services control plane with OPA policy engine |
+| [image-governance-pipeline](https://github.com/brianpelow/image-governance-pipeline) | 6-stage production services control plane with OPA policy engine |
 | [cab-automation](https://github.com/brianpelow/cab-automation) | Automated CAB packages, risk scoring, and deployment gates |
 | [mcp-compliance-grc](https://github.com/brianpelow/mcp-compliance-grc) | SOC 2, ISO 27001, and PCI-DSS control mapping and evidence generation |
 | [fintech-platform-reference](https://github.com/brianpelow/fintech-platform-reference) | Reference architecture with SOX/PCI-DSS/FFIEC control mappings |
